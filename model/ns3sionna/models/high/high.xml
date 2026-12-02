@@ -1,0 +1,2609 @@
+<scene version="2.1.0">
+
+<!-- Defaults, these can be set via the command line: -Darg=value -->
+
+
+<!-- Camera and Rendering Parameters -->
+
+	<integrator type="path" id="elm__0" name="elm__0">
+		<integer name="max_depth" value="12"/>
+	</integrator>
+
+<!-- Materials -->
+
+	<bsdf type="twosided" id="mat-itu_very_dry_ground" name="mat-itu_very_dry_ground">
+		<bsdf type="principled" name="bsdf">
+			<rgb value="0.800000 0.800000 0.800000" name="base_color"/>
+			<float name="spec_tint" value="0.000000"/>
+			<float name="spec_trans" value="0.000000"/>
+			<float name="metallic" value="0.000000"/>
+			<float name="anisotropic" value="0.000000"/>
+			<float name="roughness" value="0.250000"/>
+			<float name="sheen" value="0.000000"/>
+			<float name="sheen_tint" value="0.500000"/>
+			<float name="clearcoat" value="0.000000"/>
+			<float name="clearcoat_gloss" value="0.000900"/>
+			<float name="specular" value="0.500000"/>
+		</bsdf>
+	</bsdf>
+	<bsdf type="diffuse" id="mat-itu_glass" name="mat-itu_glass">
+		<rgb value="1.000000 0.500000 0.200000" name="reflectance"/>
+	</bsdf>
+	<bsdf type="diffuse" id="mat-itu_ceiling_board" name="mat-itu_ceiling_board">
+		<rgb value="0.290000 0.250000 0.210000" name="reflectance"/>
+	</bsdf>
+
+<!-- Emitters -->
+
+
+<!-- Shapes -->
+
+	<shape type="ply" id="mesh-Plane" name="mesh-Plane">
+		<string name="filename" value="meshes/Plane.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_very_dry_ground" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-San_Francisco_Public_Library_-_Main_Library-itu_glass" name="mesh-San_Francisco_Public_Library_-_Main_Library-itu_glass">
+		<string name="filename" value="meshes/San_Francisco_Public_Library_-_Main_Library-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-San_Francisco_Public_Library_-_Main_Library-itu_ceiling_board" name="mesh-San_Francisco_Public_Library_-_Main_Library-itu_ceiling_board">
+		<string name="filename" value="meshes/San_Francisco_Public_Library_-_Main_Library-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Asian_Art_Museum_of_San_Francisco-itu_glass" name="mesh-Asian_Art_Museum_of_San_Francisco-itu_glass">
+		<string name="filename" value="meshes/Asian_Art_Museum_of_San_Francisco-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Asian_Art_Museum_of_San_Francisco-itu_ceiling_board" name="mesh-Asian_Art_Museum_of_San_Francisco-itu_ceiling_board">
+		<string name="filename" value="meshes/Asian_Art_Museum_of_San_Francisco-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-San_Francisco_Federal_Building-itu_glass" name="mesh-San_Francisco_Federal_Building-itu_glass">
+		<string name="filename" value="meshes/San_Francisco_Federal_Building-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-San_Francisco_Federal_Building-itu_ceiling_board" name="mesh-San_Francisco_Federal_Building-itu_ceiling_board">
+		<string name="filename" value="meshes/San_Francisco_Federal_Building-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Bamboo_Asia-itu_glass" name="mesh-Bamboo_Asia-itu_glass">
+		<string name="filename" value="meshes/Bamboo_Asia-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Bamboo_Asia-itu_ceiling_board" name="mesh-Bamboo_Asia-itu_ceiling_board">
+		<string name="filename" value="meshes/Bamboo_Asia-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Best_Western_Americana_Hotel-itu_glass" name="mesh-Best_Western_Americana_Hotel-itu_glass">
+		<string name="filename" value="meshes/Best_Western_Americana_Hotel-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Best_Western_Americana_Hotel-itu_ceiling_board" name="mesh-Best_Western_Americana_Hotel-itu_ceiling_board">
+		<string name="filename" value="meshes/Best_Western_Americana_Hotel-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Prism-itu_glass" name="mesh-Prism-itu_glass">
+		<string name="filename" value="meshes/Prism-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Prism-itu_ceiling_board" name="mesh-Prism-itu_ceiling_board">
+		<string name="filename" value="meshes/Prism-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-50_Jones-itu_glass" name="mesh-50_Jones-itu_glass">
+		<string name="filename" value="meshes/50_Jones-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-50_Jones-itu_ceiling_board" name="mesh-50_Jones-itu_ceiling_board">
+		<string name="filename" value="meshes/50_Jones-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Islamic_Society_of_San_Francisco-itu_glass" name="mesh-Islamic_Society_of_San_Francisco-itu_glass">
+		<string name="filename" value="meshes/Islamic_Society_of_San_Francisco-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Islamic_Society_of_San_Francisco-itu_ceiling_board" name="mesh-Islamic_Society_of_San_Francisco-itu_ceiling_board">
+		<string name="filename" value="meshes/Islamic_Society_of_San_Francisco-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-San_Francisco_Proper_Hotel-itu_glass" name="mesh-San_Francisco_Proper_Hotel-itu_glass">
+		<string name="filename" value="meshes/San_Francisco_Proper_Hotel-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-San_Francisco_Proper_Hotel-itu_ceiling_board" name="mesh-San_Francisco_Proper_Hotel-itu_ceiling_board">
+		<string name="filename" value="meshes/San_Francisco_Proper_Hotel-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element-itu_glass" name="mesh-element-itu_glass">
+		<string name="filename" value="meshes/element-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element-itu_ceiling_board" name="mesh-element-itu_ceiling_board">
+		<string name="filename" value="meshes/element-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tenderloin_Police_Station-itu_glass" name="mesh-Tenderloin_Police_Station-itu_glass">
+		<string name="filename" value="meshes/Tenderloin_Police_Station-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tenderloin_Police_Station-itu_ceiling_board" name="mesh-Tenderloin_Police_Station-itu_ceiling_board">
+		<string name="filename" value="meshes/Tenderloin_Police_Station-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Orpheum_Building-itu_glass" name="mesh-Orpheum_Building-itu_glass">
+		<string name="filename" value="meshes/Orpheum_Building-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Orpheum_Building-itu_ceiling_board" name="mesh-Orpheum_Building-itu_ceiling_board">
+		<string name="filename" value="meshes/Orpheum_Building-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_001-itu_glass" name="mesh-element_001-itu_glass">
+		<string name="filename" value="meshes/element_001-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_001-itu_ceiling_board" name="mesh-element_001-itu_ceiling_board">
+		<string name="filename" value="meshes/element_001-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_002-itu_glass" name="mesh-element_002-itu_glass">
+		<string name="filename" value="meshes/element_002-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_002-itu_ceiling_board" name="mesh-element_002-itu_ceiling_board">
+		<string name="filename" value="meshes/element_002-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Marlton_Manor-itu_glass" name="mesh-Marlton_Manor-itu_glass">
+		<string name="filename" value="meshes/Marlton_Manor-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Marlton_Manor-itu_ceiling_board" name="mesh-Marlton_Manor-itu_ceiling_board">
+		<string name="filename" value="meshes/Marlton_Manor-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Boeddeker_Park_Clubhouse-itu_glass" name="mesh-Boeddeker_Park_Clubhouse-itu_glass">
+		<string name="filename" value="meshes/Boeddeker_Park_Clubhouse-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Boeddeker_Park_Clubhouse-itu_ceiling_board" name="mesh-Boeddeker_Park_Clubhouse-itu_ceiling_board">
+		<string name="filename" value="meshes/Boeddeker_Park_Clubhouse-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_003-itu_glass" name="mesh-element_003-itu_glass">
+		<string name="filename" value="meshes/element_003-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_003-itu_ceiling_board" name="mesh-element_003-itu_ceiling_board">
+		<string name="filename" value="meshes/element_003-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Odd_Fellows_Temple-itu_glass" name="mesh-Odd_Fellows_Temple-itu_glass">
+		<string name="filename" value="meshes/Odd_Fellows_Temple-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Odd_Fellows_Temple-itu_ceiling_board" name="mesh-Odd_Fellows_Temple-itu_ceiling_board">
+		<string name="filename" value="meshes/Odd_Fellows_Temple-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-The_Hibernia_Bank_Building-itu_glass" name="mesh-The_Hibernia_Bank_Building-itu_glass">
+		<string name="filename" value="meshes/The_Hibernia_Bank_Building-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-The_Hibernia_Bank_Building-itu_ceiling_board" name="mesh-The_Hibernia_Bank_Building-itu_ceiling_board">
+		<string name="filename" value="meshes/The_Hibernia_Bank_Building-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-DeMarillac_Academy-itu_glass" name="mesh-DeMarillac_Academy-itu_glass">
+		<string name="filename" value="meshes/DeMarillac_Academy-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-DeMarillac_Academy-itu_ceiling_board" name="mesh-DeMarillac_Academy-itu_ceiling_board">
+		<string name="filename" value="meshes/DeMarillac_Academy-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-St_Anthony_s_Vera_Haile_Senior_Housing-itu_glass" name="mesh-St_Anthony_s_Vera_Haile_Senior_Housing-itu_glass">
+		<string name="filename" value="meshes/St_Anthony_s_Vera_Haile_Senior_Housing-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-St_Anthony_s_Vera_Haile_Senior_Housing-itu_ceiling_board" name="mesh-St_Anthony_s_Vera_Haile_Senior_Housing-itu_ceiling_board">
+		<string name="filename" value="meshes/St_Anthony_s_Vera_Haile_Senior_Housing-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_004-itu_glass" name="mesh-element_004-itu_glass">
+		<string name="filename" value="meshes/element_004-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_004-itu_ceiling_board" name="mesh-element_004-itu_ceiling_board">
+		<string name="filename" value="meshes/element_004-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Saint_Boniface_Catholic_Church-itu_glass" name="mesh-Saint_Boniface_Catholic_Church-itu_glass">
+		<string name="filename" value="meshes/Saint_Boniface_Catholic_Church-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Saint_Boniface_Catholic_Church-itu_ceiling_board" name="mesh-Saint_Boniface_Catholic_Church-itu_ceiling_board">
+		<string name="filename" value="meshes/Saint_Boniface_Catholic_Church-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_005-itu_glass" name="mesh-element_005-itu_glass">
+		<string name="filename" value="meshes/element_005-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_005-itu_ceiling_board" name="mesh-element_005-itu_ceiling_board">
+		<string name="filename" value="meshes/element_005-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_006-itu_glass" name="mesh-element_006-itu_glass">
+		<string name="filename" value="meshes/element_006-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_006-itu_ceiling_board" name="mesh-element_006-itu_ceiling_board">
+		<string name="filename" value="meshes/element_006-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_007-itu_glass" name="mesh-element_007-itu_glass">
+		<string name="filename" value="meshes/element_007-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_007-itu_ceiling_board" name="mesh-element_007-itu_ceiling_board">
+		<string name="filename" value="meshes/element_007-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_008-itu_glass" name="mesh-element_008-itu_glass">
+		<string name="filename" value="meshes/element_008-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_008-itu_ceiling_board" name="mesh-element_008-itu_ceiling_board">
+		<string name="filename" value="meshes/element_008-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_009-itu_glass" name="mesh-element_009-itu_glass">
+		<string name="filename" value="meshes/element_009-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_009-itu_ceiling_board" name="mesh-element_009-itu_ceiling_board">
+		<string name="filename" value="meshes/element_009-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-UC_Law_San_Francisco-itu_glass" name="mesh-UC_Law_San_Francisco-itu_glass">
+		<string name="filename" value="meshes/UC_Law_San_Francisco-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-UC_Law_San_Francisco-itu_ceiling_board" name="mesh-UC_Law_San_Francisco-itu_ceiling_board">
+		<string name="filename" value="meshes/UC_Law_San_Francisco-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-UC_Law_San_Francisco_001-itu_glass" name="mesh-UC_Law_San_Francisco_001-itu_glass">
+		<string name="filename" value="meshes/UC_Law_San_Francisco_001-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-UC_Law_San_Francisco_001-itu_ceiling_board" name="mesh-UC_Law_San_Francisco_001-itu_ceiling_board">
+		<string name="filename" value="meshes/UC_Law_San_Francisco_001-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_010-itu_glass" name="mesh-element_010-itu_glass">
+		<string name="filename" value="meshes/element_010-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_010-itu_ceiling_board" name="mesh-element_010-itu_ceiling_board">
+		<string name="filename" value="meshes/element_010-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Warfield_Theatre-itu_glass" name="mesh-Warfield_Theatre-itu_glass">
+		<string name="filename" value="meshes/Warfield_Theatre-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Warfield_Theatre-itu_ceiling_board" name="mesh-Warfield_Theatre-itu_ceiling_board">
+		<string name="filename" value="meshes/Warfield_Theatre-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-1177_Market_at_Trinity_Place-itu_glass" name="mesh-1177_Market_at_Trinity_Place-itu_glass">
+		<string name="filename" value="meshes/1177_Market_at_Trinity_Place-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-1177_Market_at_Trinity_Place-itu_ceiling_board" name="mesh-1177_Market_at_Trinity_Place-itu_ceiling_board">
+		<string name="filename" value="meshes/1177_Market_at_Trinity_Place-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Musicians_Union_Building-itu_glass" name="mesh-Musicians_Union_Building-itu_glass">
+		<string name="filename" value="meshes/Musicians_Union_Building-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Musicians_Union_Building-itu_ceiling_board" name="mesh-Musicians_Union_Building-itu_ceiling_board">
+		<string name="filename" value="meshes/Musicians_Union_Building-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Antonia_Manor-itu_glass" name="mesh-Antonia_Manor-itu_glass">
+		<string name="filename" value="meshes/Antonia_Manor-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Antonia_Manor-itu_ceiling_board" name="mesh-Antonia_Manor-itu_ceiling_board">
+		<string name="filename" value="meshes/Antonia_Manor-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_011-itu_glass" name="mesh-element_011-itu_glass">
+		<string name="filename" value="meshes/element_011-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_011-itu_ceiling_board" name="mesh-element_011-itu_ceiling_board">
+		<string name="filename" value="meshes/element_011-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Power_Exchange-itu_glass" name="mesh-Power_Exchange-itu_glass">
+		<string name="filename" value="meshes/Power_Exchange-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Power_Exchange-itu_ceiling_board" name="mesh-Power_Exchange-itu_ceiling_board">
+		<string name="filename" value="meshes/Power_Exchange-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_012-itu_glass" name="mesh-element_012-itu_glass">
+		<string name="filename" value="meshes/element_012-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_012-itu_ceiling_board" name="mesh-element_012-itu_ceiling_board">
+		<string name="filename" value="meshes/element_012-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_013-itu_glass" name="mesh-element_013-itu_glass">
+		<string name="filename" value="meshes/element_013-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_013-itu_ceiling_board" name="mesh-element_013-itu_ceiling_board">
+		<string name="filename" value="meshes/element_013-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-The_Lofts_at_Seven-itu_glass" name="mesh-The_Lofts_at_Seven-itu_glass">
+		<string name="filename" value="meshes/The_Lofts_at_Seven-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-The_Lofts_at_Seven-itu_ceiling_board" name="mesh-The_Lofts_at_Seven-itu_ceiling_board">
+		<string name="filename" value="meshes/The_Lofts_at_Seven-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_014-itu_glass" name="mesh-element_014-itu_glass">
+		<string name="filename" value="meshes/element_014-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_014-itu_ceiling_board" name="mesh-element_014-itu_ceiling_board">
+		<string name="filename" value="meshes/element_014-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Strand_Theatre-itu_glass" name="mesh-Strand_Theatre-itu_glass">
+		<string name="filename" value="meshes/Strand_Theatre-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Strand_Theatre-itu_ceiling_board" name="mesh-Strand_Theatre-itu_ceiling_board">
+		<string name="filename" value="meshes/Strand_Theatre-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Soma_Grand-itu_glass" name="mesh-Soma_Grand-itu_glass">
+		<string name="filename" value="meshes/Soma_Grand-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Soma_Grand-itu_ceiling_board" name="mesh-Soma_Grand-itu_ceiling_board">
+		<string name="filename" value="meshes/Soma_Grand-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-LightHouse_for_the_Blind_and_Visually_Impaired-itu_glass" name="mesh-LightHouse_for_the_Blind_and_Visually_Impaired-itu_glass">
+		<string name="filename" value="meshes/LightHouse_for_the_Blind_and_Visually_Impaired-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-LightHouse_for_the_Blind_and_Visually_Impaired-itu_ceiling_board" name="mesh-LightHouse_for_the_Blind_and_Visually_Impaired-itu_ceiling_board">
+		<string name="filename" value="meshes/LightHouse_for_the_Blind_and_Visually_Impaired-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Budget_Inn-itu_glass" name="mesh-Budget_Inn-itu_glass">
+		<string name="filename" value="meshes/Budget_Inn-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Budget_Inn-itu_ceiling_board" name="mesh-Budget_Inn-itu_ceiling_board">
+		<string name="filename" value="meshes/Budget_Inn-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_015-itu_glass" name="mesh-element_015-itu_glass">
+		<string name="filename" value="meshes/element_015-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_015-itu_ceiling_board" name="mesh-element_015-itu_ceiling_board">
+		<string name="filename" value="meshes/element_015-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_016-itu_glass" name="mesh-element_016-itu_glass">
+		<string name="filename" value="meshes/element_016-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_016-itu_ceiling_board" name="mesh-element_016-itu_ceiling_board">
+		<string name="filename" value="meshes/element_016-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_017-itu_glass" name="mesh-element_017-itu_glass">
+		<string name="filename" value="meshes/element_017-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_017-itu_ceiling_board" name="mesh-element_017-itu_ceiling_board">
+		<string name="filename" value="meshes/element_017-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_018-itu_glass" name="mesh-element_018-itu_glass">
+		<string name="filename" value="meshes/element_018-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_018-itu_ceiling_board" name="mesh-element_018-itu_ceiling_board">
+		<string name="filename" value="meshes/element_018-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_019-itu_glass" name="mesh-element_019-itu_glass">
+		<string name="filename" value="meshes/element_019-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_019-itu_ceiling_board" name="mesh-element_019-itu_ceiling_board">
+		<string name="filename" value="meshes/element_019-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_020-itu_glass" name="mesh-element_020-itu_glass">
+		<string name="filename" value="meshes/element_020-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_020-itu_ceiling_board" name="mesh-element_020-itu_ceiling_board">
+		<string name="filename" value="meshes/element_020-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_021-itu_glass" name="mesh-element_021-itu_glass">
+		<string name="filename" value="meshes/element_021-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_021-itu_ceiling_board" name="mesh-element_021-itu_ceiling_board">
+		<string name="filename" value="meshes/element_021-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_022-itu_glass" name="mesh-element_022-itu_glass">
+		<string name="filename" value="meshes/element_022-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_022-itu_ceiling_board" name="mesh-element_022-itu_ceiling_board">
+		<string name="filename" value="meshes/element_022-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_023-itu_glass" name="mesh-element_023-itu_glass">
+		<string name="filename" value="meshes/element_023-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_023-itu_ceiling_board" name="mesh-element_023-itu_ceiling_board">
+		<string name="filename" value="meshes/element_023-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_024-itu_glass" name="mesh-element_024-itu_glass">
+		<string name="filename" value="meshes/element_024-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_024-itu_ceiling_board" name="mesh-element_024-itu_ceiling_board">
+		<string name="filename" value="meshes/element_024-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_025-itu_glass" name="mesh-element_025-itu_glass">
+		<string name="filename" value="meshes/element_025-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_025-itu_ceiling_board" name="mesh-element_025-itu_ceiling_board">
+		<string name="filename" value="meshes/element_025-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_026-itu_glass" name="mesh-element_026-itu_glass">
+		<string name="filename" value="meshes/element_026-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_026-itu_ceiling_board" name="mesh-element_026-itu_ceiling_board">
+		<string name="filename" value="meshes/element_026-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_027-itu_glass" name="mesh-element_027-itu_glass">
+		<string name="filename" value="meshes/element_027-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_027-itu_ceiling_board" name="mesh-element_027-itu_ceiling_board">
+		<string name="filename" value="meshes/element_027-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Winsor_Hotel-itu_glass" name="mesh-Winsor_Hotel-itu_glass">
+		<string name="filename" value="meshes/Winsor_Hotel-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Winsor_Hotel-itu_ceiling_board" name="mesh-Winsor_Hotel-itu_ceiling_board">
+		<string name="filename" value="meshes/Winsor_Hotel-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_028-itu_glass" name="mesh-element_028-itu_glass">
+		<string name="filename" value="meshes/element_028-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_028-itu_ceiling_board" name="mesh-element_028-itu_ceiling_board">
+		<string name="filename" value="meshes/element_028-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Grant_Building-itu_glass" name="mesh-Grant_Building-itu_glass">
+		<string name="filename" value="meshes/Grant_Building-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Grant_Building-itu_ceiling_board" name="mesh-Grant_Building-itu_ceiling_board">
+		<string name="filename" value="meshes/Grant_Building-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_029-itu_glass" name="mesh-element_029-itu_glass">
+		<string name="filename" value="meshes/element_029-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_029-itu_ceiling_board" name="mesh-element_029-itu_ceiling_board">
+		<string name="filename" value="meshes/element_029-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_030-itu_glass" name="mesh-element_030-itu_glass">
+		<string name="filename" value="meshes/element_030-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_030-itu_ceiling_board" name="mesh-element_030-itu_ceiling_board">
+		<string name="filename" value="meshes/element_030-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_031-itu_glass" name="mesh-element_031-itu_glass">
+		<string name="filename" value="meshes/element_031-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_031-itu_ceiling_board" name="mesh-element_031-itu_ceiling_board">
+		<string name="filename" value="meshes/element_031-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_032-itu_glass" name="mesh-element_032-itu_glass">
+		<string name="filename" value="meshes/element_032-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_032-itu_ceiling_board" name="mesh-element_032-itu_ceiling_board">
+		<string name="filename" value="meshes/element_032-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_033-itu_glass" name="mesh-element_033-itu_glass">
+		<string name="filename" value="meshes/element_033-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_033-itu_ceiling_board" name="mesh-element_033-itu_ceiling_board">
+		<string name="filename" value="meshes/element_033-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Aida_Hotel-itu_glass" name="mesh-Aida_Hotel-itu_glass">
+		<string name="filename" value="meshes/Aida_Hotel-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Aida_Hotel-itu_ceiling_board" name="mesh-Aida_Hotel-itu_ceiling_board">
+		<string name="filename" value="meshes/Aida_Hotel-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_034-itu_glass" name="mesh-element_034-itu_glass">
+		<string name="filename" value="meshes/element_034-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_034-itu_ceiling_board" name="mesh-element_034-itu_ceiling_board">
+		<string name="filename" value="meshes/element_034-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Square_Pie_Guys-itu_glass" name="mesh-Square_Pie_Guys-itu_glass">
+		<string name="filename" value="meshes/Square_Pie_Guys-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Square_Pie_Guys-itu_ceiling_board" name="mesh-Square_Pie_Guys-itu_ceiling_board">
+		<string name="filename" value="meshes/Square_Pie_Guys-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_035-itu_glass" name="mesh-element_035-itu_glass">
+		<string name="filename" value="meshes/element_035-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_035-itu_ceiling_board" name="mesh-element_035-itu_ceiling_board">
+		<string name="filename" value="meshes/element_035-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_036-itu_glass" name="mesh-element_036-itu_glass">
+		<string name="filename" value="meshes/element_036-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_036-itu_ceiling_board" name="mesh-element_036-itu_ceiling_board">
+		<string name="filename" value="meshes/element_036-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Dorothy_Day_Community-itu_glass" name="mesh-Dorothy_Day_Community-itu_glass">
+		<string name="filename" value="meshes/Dorothy_Day_Community-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Dorothy_Day_Community-itu_ceiling_board" name="mesh-Dorothy_Day_Community-itu_ceiling_board">
+		<string name="filename" value="meshes/Dorothy_Day_Community-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_037-itu_glass" name="mesh-element_037-itu_glass">
+		<string name="filename" value="meshes/element_037-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_037-itu_ceiling_board" name="mesh-element_037-itu_ceiling_board">
+		<string name="filename" value="meshes/element_037-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-UC_Law_San_Francisco_McAllister_Tower-itu_glass" name="mesh-UC_Law_San_Francisco_McAllister_Tower-itu_glass">
+		<string name="filename" value="meshes/UC_Law_San_Francisco_McAllister_Tower-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-UC_Law_San_Francisco_McAllister_Tower-itu_ceiling_board" name="mesh-UC_Law_San_Francisco_McAllister_Tower-itu_ceiling_board">
+		<string name="filename" value="meshes/UC_Law_San_Francisco_McAllister_Tower-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Lutheran_Social_Services-itu_glass" name="mesh-Lutheran_Social_Services-itu_glass">
+		<string name="filename" value="meshes/Lutheran_Social_Services-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Lutheran_Social_Services-itu_ceiling_board" name="mesh-Lutheran_Social_Services-itu_ceiling_board">
+		<string name="filename" value="meshes/Lutheran_Social_Services-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_038-itu_glass" name="mesh-element_038-itu_glass">
+		<string name="filename" value="meshes/element_038-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_038-itu_ceiling_board" name="mesh-element_038-itu_ceiling_board">
+		<string name="filename" value="meshes/element_038-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Civic_Center_Residence-itu_glass" name="mesh-Civic_Center_Residence-itu_glass">
+		<string name="filename" value="meshes/Civic_Center_Residence-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Civic_Center_Residence-itu_ceiling_board" name="mesh-Civic_Center_Residence-itu_ceiling_board">
+		<string name="filename" value="meshes/Civic_Center_Residence-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-The_Salvation_Army_Railton_Place-itu_glass" name="mesh-The_Salvation_Army_Railton_Place-itu_glass">
+		<string name="filename" value="meshes/The_Salvation_Army_Railton_Place-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-The_Salvation_Army_Railton_Place-itu_ceiling_board" name="mesh-The_Salvation_Army_Railton_Place-itu_ceiling_board">
+		<string name="filename" value="meshes/The_Salvation_Army_Railton_Place-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_039-itu_glass" name="mesh-element_039-itu_glass">
+		<string name="filename" value="meshes/element_039-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_039-itu_ceiling_board" name="mesh-element_039-itu_ceiling_board">
+		<string name="filename" value="meshes/element_039-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_040-itu_glass" name="mesh-element_040-itu_glass">
+		<string name="filename" value="meshes/element_040-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_040-itu_ceiling_board" name="mesh-element_040-itu_ceiling_board">
+		<string name="filename" value="meshes/element_040-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-205_Jones_Apartments-itu_glass" name="mesh-205_Jones_Apartments-itu_glass">
+		<string name="filename" value="meshes/205_Jones_Apartments-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-205_Jones_Apartments-itu_ceiling_board" name="mesh-205_Jones_Apartments-itu_ceiling_board">
+		<string name="filename" value="meshes/205_Jones_Apartments-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_041-itu_glass" name="mesh-element_041-itu_glass">
+		<string name="filename" value="meshes/element_041-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_041-itu_ceiling_board" name="mesh-element_041-itu_ceiling_board">
+		<string name="filename" value="meshes/element_041-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_042-itu_glass" name="mesh-element_042-itu_glass">
+		<string name="filename" value="meshes/element_042-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_042-itu_ceiling_board" name="mesh-element_042-itu_ceiling_board">
+		<string name="filename" value="meshes/element_042-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Barcelona_Apartments-itu_glass" name="mesh-Barcelona_Apartments-itu_glass">
+		<string name="filename" value="meshes/Barcelona_Apartments-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Barcelona_Apartments-itu_ceiling_board" name="mesh-Barcelona_Apartments-itu_ceiling_board">
+		<string name="filename" value="meshes/Barcelona_Apartments-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_043-itu_glass" name="mesh-element_043-itu_glass">
+		<string name="filename" value="meshes/element_043-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_043-itu_ceiling_board" name="mesh-element_043-itu_ceiling_board">
+		<string name="filename" value="meshes/element_043-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_044-itu_glass" name="mesh-element_044-itu_glass">
+		<string name="filename" value="meshes/element_044-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_044-itu_ceiling_board" name="mesh-element_044-itu_ceiling_board">
+		<string name="filename" value="meshes/element_044-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_045-itu_glass" name="mesh-element_045-itu_glass">
+		<string name="filename" value="meshes/element_045-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_045-itu_ceiling_board" name="mesh-element_045-itu_ceiling_board">
+		<string name="filename" value="meshes/element_045-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Drake_Hotel-itu_glass" name="mesh-Drake_Hotel-itu_glass">
+		<string name="filename" value="meshes/Drake_Hotel-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Drake_Hotel-itu_ceiling_board" name="mesh-Drake_Hotel-itu_ceiling_board">
+		<string name="filename" value="meshes/Drake_Hotel-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_046-itu_glass" name="mesh-element_046-itu_glass">
+		<string name="filename" value="meshes/element_046-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_046-itu_ceiling_board" name="mesh-element_046-itu_ceiling_board">
+		<string name="filename" value="meshes/element_046-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Elite_Inn-itu_glass" name="mesh-Elite_Inn-itu_glass">
+		<string name="filename" value="meshes/Elite_Inn-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Elite_Inn-itu_ceiling_board" name="mesh-Elite_Inn-itu_ceiling_board">
+		<string name="filename" value="meshes/Elite_Inn-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-111_Taylor_St__Apartments-itu_glass" name="mesh-111_Taylor_St__Apartments-itu_glass">
+		<string name="filename" value="meshes/111_Taylor_St__Apartments-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-111_Taylor_St__Apartments-itu_ceiling_board" name="mesh-111_Taylor_St__Apartments-itu_ceiling_board">
+		<string name="filename" value="meshes/111_Taylor_St__Apartments-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Helen_Hotel-itu_glass" name="mesh-Helen_Hotel-itu_glass">
+		<string name="filename" value="meshes/Helen_Hotel-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Helen_Hotel-itu_ceiling_board" name="mesh-Helen_Hotel-itu_ceiling_board">
+		<string name="filename" value="meshes/Helen_Hotel-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_047-itu_glass" name="mesh-element_047-itu_glass">
+		<string name="filename" value="meshes/element_047-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_047-itu_ceiling_board" name="mesh-element_047-itu_ceiling_board">
+		<string name="filename" value="meshes/element_047-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Camelot_Hotel-itu_glass" name="mesh-Camelot_Hotel-itu_glass">
+		<string name="filename" value="meshes/Camelot_Hotel-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Camelot_Hotel-itu_ceiling_board" name="mesh-Camelot_Hotel-itu_ceiling_board">
+		<string name="filename" value="meshes/Camelot_Hotel-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Franciscan_Towers-itu_glass" name="mesh-Franciscan_Towers-itu_glass">
+		<string name="filename" value="meshes/Franciscan_Towers-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Franciscan_Towers-itu_ceiling_board" name="mesh-Franciscan_Towers-itu_ceiling_board">
+		<string name="filename" value="meshes/Franciscan_Towers-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-EROS_-_the_Center_for_Safe_Sex-itu_glass" name="mesh-EROS_-_the_Center_for_Safe_Sex-itu_glass">
+		<string name="filename" value="meshes/EROS_-_the_Center_for_Safe_Sex-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-EROS_-_the_Center_for_Safe_Sex-itu_ceiling_board" name="mesh-EROS_-_the_Center_for_Safe_Sex-itu_ceiling_board">
+		<string name="filename" value="meshes/EROS_-_the_Center_for_Safe_Sex-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Curran_House-itu_glass" name="mesh-Curran_House-itu_glass">
+		<string name="filename" value="meshes/Curran_House-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Curran_House-itu_ceiling_board" name="mesh-Curran_House-itu_ceiling_board">
+		<string name="filename" value="meshes/Curran_House-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Crazy_Horse_Gentlemen_s_Club-itu_glass" name="mesh-Crazy_Horse_Gentlemen_s_Club-itu_glass">
+		<string name="filename" value="meshes/Crazy_Horse_Gentlemen_s_Club-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Crazy_Horse_Gentlemen_s_Club-itu_ceiling_board" name="mesh-Crazy_Horse_Gentlemen_s_Club-itu_ceiling_board">
+		<string name="filename" value="meshes/Crazy_Horse_Gentlemen_s_Club-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_048-itu_glass" name="mesh-element_048-itu_glass">
+		<string name="filename" value="meshes/element_048-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_048-itu_ceiling_board" name="mesh-element_048-itu_ceiling_board">
+		<string name="filename" value="meshes/element_048-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_049-itu_glass" name="mesh-element_049-itu_glass">
+		<string name="filename" value="meshes/element_049-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_049-itu_ceiling_board" name="mesh-element_049-itu_ceiling_board">
+		<string name="filename" value="meshes/element_049-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_050-itu_glass" name="mesh-element_050-itu_glass">
+		<string name="filename" value="meshes/element_050-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_050-itu_ceiling_board" name="mesh-element_050-itu_ceiling_board">
+		<string name="filename" value="meshes/element_050-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_051-itu_glass" name="mesh-element_051-itu_glass">
+		<string name="filename" value="meshes/element_051-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_051-itu_ceiling_board" name="mesh-element_051-itu_ceiling_board">
+		<string name="filename" value="meshes/element_051-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_052-itu_glass" name="mesh-element_052-itu_glass">
+		<string name="filename" value="meshes/element_052-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_052-itu_ceiling_board" name="mesh-element_052-itu_ceiling_board">
+		<string name="filename" value="meshes/element_052-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_053-itu_glass" name="mesh-element_053-itu_glass">
+		<string name="filename" value="meshes/element_053-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_053-itu_ceiling_board" name="mesh-element_053-itu_ceiling_board">
+		<string name="filename" value="meshes/element_053-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_054-itu_glass" name="mesh-element_054-itu_glass">
+		<string name="filename" value="meshes/element_054-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_054-itu_ceiling_board" name="mesh-element_054-itu_ceiling_board">
+		<string name="filename" value="meshes/element_054-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_055-itu_glass" name="mesh-element_055-itu_glass">
+		<string name="filename" value="meshes/element_055-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_055-itu_ceiling_board" name="mesh-element_055-itu_ceiling_board">
+		<string name="filename" value="meshes/element_055-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_056-itu_glass" name="mesh-element_056-itu_glass">
+		<string name="filename" value="meshes/element_056-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_056-itu_ceiling_board" name="mesh-element_056-itu_ceiling_board">
+		<string name="filename" value="meshes/element_056-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_057-itu_glass" name="mesh-element_057-itu_glass">
+		<string name="filename" value="meshes/element_057-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_057-itu_ceiling_board" name="mesh-element_057-itu_ceiling_board">
+		<string name="filename" value="meshes/element_057-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_058-itu_glass" name="mesh-element_058-itu_glass">
+		<string name="filename" value="meshes/element_058-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_058-itu_ceiling_board" name="mesh-element_058-itu_ceiling_board">
+		<string name="filename" value="meshes/element_058-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-The_Senator-itu_glass" name="mesh-The_Senator-itu_glass">
+		<string name="filename" value="meshes/The_Senator-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-The_Senator-itu_ceiling_board" name="mesh-The_Senator-itu_ceiling_board">
+		<string name="filename" value="meshes/The_Senator-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_059-itu_glass" name="mesh-element_059-itu_glass">
+		<string name="filename" value="meshes/element_059-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_059-itu_ceiling_board" name="mesh-element_059-itu_ceiling_board">
+		<string name="filename" value="meshes/element_059-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_060-itu_glass" name="mesh-element_060-itu_glass">
+		<string name="filename" value="meshes/element_060-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_060-itu_ceiling_board" name="mesh-element_060-itu_ceiling_board">
+		<string name="filename" value="meshes/element_060-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_061-itu_glass" name="mesh-element_061-itu_glass">
+		<string name="filename" value="meshes/element_061-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_061-itu_ceiling_board" name="mesh-element_061-itu_ceiling_board">
+		<string name="filename" value="meshes/element_061-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_062-itu_glass" name="mesh-element_062-itu_glass">
+		<string name="filename" value="meshes/element_062-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_062-itu_ceiling_board" name="mesh-element_062-itu_ceiling_board">
+		<string name="filename" value="meshes/element_062-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Hotel_Western-itu_glass" name="mesh-Hotel_Western-itu_glass">
+		<string name="filename" value="meshes/Hotel_Western-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Hotel_Western-itu_ceiling_board" name="mesh-Hotel_Western-itu_ceiling_board">
+		<string name="filename" value="meshes/Hotel_Western-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_063-itu_glass" name="mesh-element_063-itu_glass">
+		<string name="filename" value="meshes/element_063-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_063-itu_ceiling_board" name="mesh-element_063-itu_ceiling_board">
+		<string name="filename" value="meshes/element_063-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_064-itu_glass" name="mesh-element_064-itu_glass">
+		<string name="filename" value="meshes/element_064-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_064-itu_ceiling_board" name="mesh-element_064-itu_ceiling_board">
+		<string name="filename" value="meshes/element_064-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Hotel_Verona-itu_glass" name="mesh-Hotel_Verona-itu_glass">
+		<string name="filename" value="meshes/Hotel_Verona-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Hotel_Verona-itu_ceiling_board" name="mesh-Hotel_Verona-itu_ceiling_board">
+		<string name="filename" value="meshes/Hotel_Verona-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_065-itu_glass" name="mesh-element_065-itu_glass">
+		<string name="filename" value="meshes/element_065-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_065-itu_ceiling_board" name="mesh-element_065-itu_ceiling_board">
+		<string name="filename" value="meshes/element_065-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Elm_Hotel-itu_glass" name="mesh-Elm_Hotel-itu_glass">
+		<string name="filename" value="meshes/Elm_Hotel-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Elm_Hotel-itu_ceiling_board" name="mesh-Elm_Hotel-itu_ceiling_board">
+		<string name="filename" value="meshes/Elm_Hotel-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Herald_Hotel_Apartments-itu_glass" name="mesh-Herald_Hotel_Apartments-itu_glass">
+		<string name="filename" value="meshes/Herald_Hotel_Apartments-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Herald_Hotel_Apartments-itu_ceiling_board" name="mesh-Herald_Hotel_Apartments-itu_ceiling_board">
+		<string name="filename" value="meshes/Herald_Hotel_Apartments-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Cadillac_Hotel-itu_glass" name="mesh-Cadillac_Hotel-itu_glass">
+		<string name="filename" value="meshes/Cadillac_Hotel-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Cadillac_Hotel-itu_ceiling_board" name="mesh-Cadillac_Hotel-itu_ceiling_board">
+		<string name="filename" value="meshes/Cadillac_Hotel-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_066-itu_glass" name="mesh-element_066-itu_glass">
+		<string name="filename" value="meshes/element_066-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_066-itu_ceiling_board" name="mesh-element_066-itu_ceiling_board">
+		<string name="filename" value="meshes/element_066-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Alexander_Residence-itu_glass" name="mesh-Alexander_Residence-itu_glass">
+		<string name="filename" value="meshes/Alexander_Residence-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Alexander_Residence-itu_ceiling_board" name="mesh-Alexander_Residence-itu_ceiling_board">
+		<string name="filename" value="meshes/Alexander_Residence-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_067-itu_glass" name="mesh-element_067-itu_glass">
+		<string name="filename" value="meshes/element_067-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_067-itu_ceiling_board" name="mesh-element_067-itu_ceiling_board">
+		<string name="filename" value="meshes/element_067-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-K___H_Hotel-itu_glass" name="mesh-K___H_Hotel-itu_glass">
+		<string name="filename" value="meshes/K___H_Hotel-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-K___H_Hotel-itu_ceiling_board" name="mesh-K___H_Hotel-itu_ceiling_board">
+		<string name="filename" value="meshes/K___H_Hotel-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Albermarle_Apartments-itu_glass" name="mesh-Albermarle_Apartments-itu_glass">
+		<string name="filename" value="meshes/Albermarle_Apartments-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Albermarle_Apartments-itu_ceiling_board" name="mesh-Albermarle_Apartments-itu_ceiling_board">
+		<string name="filename" value="meshes/Albermarle_Apartments-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Hamlin_Hotel-itu_glass" name="mesh-Hamlin_Hotel-itu_glass">
+		<string name="filename" value="meshes/Hamlin_Hotel-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Hamlin_Hotel-itu_ceiling_board" name="mesh-Hamlin_Hotel-itu_ceiling_board">
+		<string name="filename" value="meshes/Hamlin_Hotel-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_068-itu_glass" name="mesh-element_068-itu_glass">
+		<string name="filename" value="meshes/element_068-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_068-itu_ceiling_board" name="mesh-element_068-itu_ceiling_board">
+		<string name="filename" value="meshes/element_068-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Alto_Apartments-itu_glass" name="mesh-Alto_Apartments-itu_glass">
+		<string name="filename" value="meshes/Alto_Apartments-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Alto_Apartments-itu_ceiling_board" name="mesh-Alto_Apartments-itu_ceiling_board">
+		<string name="filename" value="meshes/Alto_Apartments-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_069-itu_glass" name="mesh-element_069-itu_glass">
+		<string name="filename" value="meshes/element_069-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_069-itu_ceiling_board" name="mesh-element_069-itu_ceiling_board">
+		<string name="filename" value="meshes/element_069-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_070-itu_glass" name="mesh-element_070-itu_glass">
+		<string name="filename" value="meshes/element_070-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_070-itu_ceiling_board" name="mesh-element_070-itu_ceiling_board">
+		<string name="filename" value="meshes/element_070-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Found_Study-itu_glass" name="mesh-Found_Study-itu_glass">
+		<string name="filename" value="meshes/Found_Study-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Found_Study-itu_ceiling_board" name="mesh-Found_Study-itu_ceiling_board">
+		<string name="filename" value="meshes/Found_Study-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Aranda_Residence-itu_glass" name="mesh-Aranda_Residence-itu_glass">
+		<string name="filename" value="meshes/Aranda_Residence-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Aranda_Residence-itu_ceiling_board" name="mesh-Aranda_Residence-itu_ceiling_board">
+		<string name="filename" value="meshes/Aranda_Residence-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Dahlia_Hotel-itu_glass" name="mesh-Dahlia_Hotel-itu_glass">
+		<string name="filename" value="meshes/Dahlia_Hotel-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Dahlia_Hotel-itu_ceiling_board" name="mesh-Dahlia_Hotel-itu_ceiling_board">
+		<string name="filename" value="meshes/Dahlia_Hotel-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-West_Hotel-itu_glass" name="mesh-West_Hotel-itu_glass">
+		<string name="filename" value="meshes/West_Hotel-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-West_Hotel-itu_ceiling_board" name="mesh-West_Hotel-itu_ceiling_board">
+		<string name="filename" value="meshes/West_Hotel-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Dalt_Hotel-itu_glass" name="mesh-Dalt_Hotel-itu_glass">
+		<string name="filename" value="meshes/Dalt_Hotel-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Dalt_Hotel-itu_ceiling_board" name="mesh-Dalt_Hotel-itu_ceiling_board">
+		<string name="filename" value="meshes/Dalt_Hotel-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_071-itu_glass" name="mesh-element_071-itu_glass">
+		<string name="filename" value="meshes/element_071-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_071-itu_ceiling_board" name="mesh-element_071-itu_ceiling_board">
+		<string name="filename" value="meshes/element_071-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-The_Ambassador_Hotel-itu_glass" name="mesh-The_Ambassador_Hotel-itu_glass">
+		<string name="filename" value="meshes/The_Ambassador_Hotel-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-The_Ambassador_Hotel-itu_ceiling_board" name="mesh-The_Ambassador_Hotel-itu_ceiling_board">
+		<string name="filename" value="meshes/The_Ambassador_Hotel-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_072-itu_glass" name="mesh-element_072-itu_glass">
+		<string name="filename" value="meshes/element_072-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_072-itu_ceiling_board" name="mesh-element_072-itu_ceiling_board">
+		<string name="filename" value="meshes/element_072-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Winston_Arms_Apartments-itu_glass" name="mesh-Winston_Arms_Apartments-itu_glass">
+		<string name="filename" value="meshes/Winston_Arms_Apartments-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Winston_Arms_Apartments-itu_ceiling_board" name="mesh-Winston_Arms_Apartments-itu_ceiling_board">
+		<string name="filename" value="meshes/Winston_Arms_Apartments-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Golden_Gate_Theater-itu_glass" name="mesh-Golden_Gate_Theater-itu_glass">
+		<string name="filename" value="meshes/Golden_Gate_Theater-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Golden_Gate_Theater-itu_ceiling_board" name="mesh-Golden_Gate_Theater-itu_ceiling_board">
+		<string name="filename" value="meshes/Golden_Gate_Theater-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_073-itu_glass" name="mesh-element_073-itu_glass">
+		<string name="filename" value="meshes/element_073-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_073-itu_ceiling_board" name="mesh-element_073-itu_ceiling_board">
+		<string name="filename" value="meshes/element_073-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_074-itu_glass" name="mesh-element_074-itu_glass">
+		<string name="filename" value="meshes/element_074-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_074-itu_ceiling_board" name="mesh-element_074-itu_ceiling_board">
+		<string name="filename" value="meshes/element_074-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_075-itu_glass" name="mesh-element_075-itu_glass">
+		<string name="filename" value="meshes/element_075-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_075-itu_ceiling_board" name="mesh-element_075-itu_ceiling_board">
+		<string name="filename" value="meshes/element_075-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_076-itu_glass" name="mesh-element_076-itu_glass">
+		<string name="filename" value="meshes/element_076-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_076-itu_ceiling_board" name="mesh-element_076-itu_ceiling_board">
+		<string name="filename" value="meshes/element_076-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_077-itu_glass" name="mesh-element_077-itu_glass">
+		<string name="filename" value="meshes/element_077-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_077-itu_ceiling_board" name="mesh-element_077-itu_ceiling_board">
+		<string name="filename" value="meshes/element_077-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-The_Lyric_Hotel-itu_glass" name="mesh-The_Lyric_Hotel-itu_glass">
+		<string name="filename" value="meshes/The_Lyric_Hotel-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-The_Lyric_Hotel-itu_ceiling_board" name="mesh-The_Lyric_Hotel-itu_ceiling_board">
+		<string name="filename" value="meshes/The_Lyric_Hotel-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_078-itu_glass" name="mesh-element_078-itu_glass">
+		<string name="filename" value="meshes/element_078-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_078-itu_ceiling_board" name="mesh-element_078-itu_ceiling_board">
+		<string name="filename" value="meshes/element_078-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_079-itu_glass" name="mesh-element_079-itu_glass">
+		<string name="filename" value="meshes/element_079-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_079-itu_ceiling_board" name="mesh-element_079-itu_ceiling_board">
+		<string name="filename" value="meshes/element_079-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_080-itu_glass" name="mesh-element_080-itu_glass">
+		<string name="filename" value="meshes/element_080-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_080-itu_ceiling_board" name="mesh-element_080-itu_ceiling_board">
+		<string name="filename" value="meshes/element_080-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_081-itu_glass" name="mesh-element_081-itu_glass">
+		<string name="filename" value="meshes/element_081-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_081-itu_ceiling_board" name="mesh-element_081-itu_ceiling_board">
+		<string name="filename" value="meshes/element_081-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_082-itu_glass" name="mesh-element_082-itu_glass">
+		<string name="filename" value="meshes/element_082-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_082-itu_ceiling_board" name="mesh-element_082-itu_ceiling_board">
+		<string name="filename" value="meshes/element_082-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_083-itu_glass" name="mesh-element_083-itu_glass">
+		<string name="filename" value="meshes/element_083-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_083-itu_ceiling_board" name="mesh-element_083-itu_ceiling_board">
+		<string name="filename" value="meshes/element_083-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_084-itu_glass" name="mesh-element_084-itu_glass">
+		<string name="filename" value="meshes/element_084-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_084-itu_ceiling_board" name="mesh-element_084-itu_ceiling_board">
+		<string name="filename" value="meshes/element_084-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_085-itu_glass" name="mesh-element_085-itu_glass">
+		<string name="filename" value="meshes/element_085-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_085-itu_ceiling_board" name="mesh-element_085-itu_ceiling_board">
+		<string name="filename" value="meshes/element_085-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_086-itu_glass" name="mesh-element_086-itu_glass">
+		<string name="filename" value="meshes/element_086-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_086-itu_ceiling_board" name="mesh-element_086-itu_ceiling_board">
+		<string name="filename" value="meshes/element_086-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_087-itu_glass" name="mesh-element_087-itu_glass">
+		<string name="filename" value="meshes/element_087-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_087-itu_ceiling_board" name="mesh-element_087-itu_ceiling_board">
+		<string name="filename" value="meshes/element_087-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_088-itu_glass" name="mesh-element_088-itu_glass">
+		<string name="filename" value="meshes/element_088-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_088-itu_ceiling_board" name="mesh-element_088-itu_ceiling_board">
+		<string name="filename" value="meshes/element_088-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_089-itu_glass" name="mesh-element_089-itu_glass">
+		<string name="filename" value="meshes/element_089-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_089-itu_ceiling_board" name="mesh-element_089-itu_ceiling_board">
+		<string name="filename" value="meshes/element_089-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Earle_Hotel-itu_glass" name="mesh-Earle_Hotel-itu_glass">
+		<string name="filename" value="meshes/Earle_Hotel-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Earle_Hotel-itu_ceiling_board" name="mesh-Earle_Hotel-itu_ceiling_board">
+		<string name="filename" value="meshes/Earle_Hotel-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_090-itu_glass" name="mesh-element_090-itu_glass">
+		<string name="filename" value="meshes/element_090-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_090-itu_ceiling_board" name="mesh-element_090-itu_ceiling_board">
+		<string name="filename" value="meshes/element_090-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Service_Employees_Union-itu_glass" name="mesh-Service_Employees_Union-itu_glass">
+		<string name="filename" value="meshes/Service_Employees_Union-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Service_Employees_Union-itu_ceiling_board" name="mesh-Service_Employees_Union-itu_ceiling_board">
+		<string name="filename" value="meshes/Service_Employees_Union-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_091-itu_glass" name="mesh-element_091-itu_glass">
+		<string name="filename" value="meshes/element_091-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_091-itu_ceiling_board" name="mesh-element_091-itu_ceiling_board">
+		<string name="filename" value="meshes/element_091-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Kelly_Cullen_Community-itu_glass" name="mesh-Kelly_Cullen_Community-itu_glass">
+		<string name="filename" value="meshes/Kelly_Cullen_Community-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Kelly_Cullen_Community-itu_ceiling_board" name="mesh-Kelly_Cullen_Community-itu_ceiling_board">
+		<string name="filename" value="meshes/Kelly_Cullen_Community-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Page_Hotel-itu_glass" name="mesh-Page_Hotel-itu_glass">
+		<string name="filename" value="meshes/Page_Hotel-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Page_Hotel-itu_ceiling_board" name="mesh-Page_Hotel-itu_ceiling_board">
+		<string name="filename" value="meshes/Page_Hotel-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Oasis_Apartments-itu_glass" name="mesh-Oasis_Apartments-itu_glass">
+		<string name="filename" value="meshes/Oasis_Apartments-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Oasis_Apartments-itu_ceiling_board" name="mesh-Oasis_Apartments-itu_ceiling_board">
+		<string name="filename" value="meshes/Oasis_Apartments-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_092-itu_glass" name="mesh-element_092-itu_glass">
+		<string name="filename" value="meshes/element_092-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_092-itu_ceiling_board" name="mesh-element_092-itu_ceiling_board">
+		<string name="filename" value="meshes/element_092-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_093-itu_glass" name="mesh-element_093-itu_glass">
+		<string name="filename" value="meshes/element_093-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_093-itu_ceiling_board" name="mesh-element_093-itu_ceiling_board">
+		<string name="filename" value="meshes/element_093-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_094-itu_glass" name="mesh-element_094-itu_glass">
+		<string name="filename" value="meshes/element_094-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_094-itu_ceiling_board" name="mesh-element_094-itu_ceiling_board">
+		<string name="filename" value="meshes/element_094-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_095-itu_glass" name="mesh-element_095-itu_glass">
+		<string name="filename" value="meshes/element_095-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_095-itu_ceiling_board" name="mesh-element_095-itu_ceiling_board">
+		<string name="filename" value="meshes/element_095-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_096-itu_glass" name="mesh-element_096-itu_glass">
+		<string name="filename" value="meshes/element_096-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_096-itu_ceiling_board" name="mesh-element_096-itu_ceiling_board">
+		<string name="filename" value="meshes/element_096-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Hotel_Hurley-itu_glass" name="mesh-Hotel_Hurley-itu_glass">
+		<string name="filename" value="meshes/Hotel_Hurley-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Hotel_Hurley-itu_ceiling_board" name="mesh-Hotel_Hurley-itu_ceiling_board">
+		<string name="filename" value="meshes/Hotel_Hurley-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Midori_Hotel-itu_glass" name="mesh-Midori_Hotel-itu_glass">
+		<string name="filename" value="meshes/Midori_Hotel-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Midori_Hotel-itu_ceiling_board" name="mesh-Midori_Hotel-itu_ceiling_board">
+		<string name="filename" value="meshes/Midori_Hotel-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Mosser_Towers-itu_glass" name="mesh-Mosser_Towers-itu_glass">
+		<string name="filename" value="meshes/Mosser_Towers-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Mosser_Towers-itu_ceiling_board" name="mesh-Mosser_Towers-itu_ceiling_board">
+		<string name="filename" value="meshes/Mosser_Towers-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Mosser_Towers_001-itu_glass" name="mesh-Mosser_Towers_001-itu_glass">
+		<string name="filename" value="meshes/Mosser_Towers_001-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Mosser_Towers_001-itu_ceiling_board" name="mesh-Mosser_Towers_001-itu_ceiling_board">
+		<string name="filename" value="meshes/Mosser_Towers_001-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_097-itu_glass" name="mesh-element_097-itu_glass">
+		<string name="filename" value="meshes/element_097-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_097-itu_ceiling_board" name="mesh-element_097-itu_ceiling_board">
+		<string name="filename" value="meshes/element_097-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_098-itu_glass" name="mesh-element_098-itu_glass">
+		<string name="filename" value="meshes/element_098-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_098-itu_ceiling_board" name="mesh-element_098-itu_ceiling_board">
+		<string name="filename" value="meshes/element_098-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_099-itu_glass" name="mesh-element_099-itu_glass">
+		<string name="filename" value="meshes/element_099-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_099-itu_ceiling_board" name="mesh-element_099-itu_ceiling_board">
+		<string name="filename" value="meshes/element_099-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_100-itu_glass" name="mesh-element_100-itu_glass">
+		<string name="filename" value="meshes/element_100-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_100-itu_ceiling_board" name="mesh-element_100-itu_ceiling_board">
+		<string name="filename" value="meshes/element_100-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Cameo_Apartments-itu_glass" name="mesh-Cameo_Apartments-itu_glass">
+		<string name="filename" value="meshes/Cameo_Apartments-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Cameo_Apartments-itu_ceiling_board" name="mesh-Cameo_Apartments-itu_ceiling_board">
+		<string name="filename" value="meshes/Cameo_Apartments-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Adrian_Hotel-itu_glass" name="mesh-Adrian_Hotel-itu_glass">
+		<string name="filename" value="meshes/Adrian_Hotel-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Adrian_Hotel-itu_ceiling_board" name="mesh-Adrian_Hotel-itu_ceiling_board">
+		<string name="filename" value="meshes/Adrian_Hotel-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_101-itu_glass" name="mesh-element_101-itu_glass">
+		<string name="filename" value="meshes/element_101-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_101-itu_ceiling_board" name="mesh-element_101-itu_ceiling_board">
+		<string name="filename" value="meshes/element_101-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_102-itu_glass" name="mesh-element_102-itu_glass">
+		<string name="filename" value="meshes/element_102-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_102-itu_ceiling_board" name="mesh-element_102-itu_ceiling_board">
+		<string name="filename" value="meshes/element_102-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_103-itu_glass" name="mesh-element_103-itu_glass">
+		<string name="filename" value="meshes/element_103-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_103-itu_ceiling_board" name="mesh-element_103-itu_ceiling_board">
+		<string name="filename" value="meshes/element_103-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_104-itu_glass" name="mesh-element_104-itu_glass">
+		<string name="filename" value="meshes/element_104-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_104-itu_ceiling_board" name="mesh-element_104-itu_ceiling_board">
+		<string name="filename" value="meshes/element_104-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_105-itu_glass" name="mesh-element_105-itu_glass">
+		<string name="filename" value="meshes/element_105-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_105-itu_ceiling_board" name="mesh-element_105-itu_ceiling_board">
+		<string name="filename" value="meshes/element_105-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Allen_Hotel-itu_glass" name="mesh-Allen_Hotel-itu_glass">
+		<string name="filename" value="meshes/Allen_Hotel-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Allen_Hotel-itu_ceiling_board" name="mesh-Allen_Hotel-itu_ceiling_board">
+		<string name="filename" value="meshes/Allen_Hotel-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_106-itu_glass" name="mesh-element_106-itu_glass">
+		<string name="filename" value="meshes/element_106-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_106-itu_ceiling_board" name="mesh-element_106-itu_ceiling_board">
+		<string name="filename" value="meshes/element_106-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_107-itu_glass" name="mesh-element_107-itu_glass">
+		<string name="filename" value="meshes/element_107-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_107-itu_ceiling_board" name="mesh-element_107-itu_ceiling_board">
+		<string name="filename" value="meshes/element_107-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_108-itu_glass" name="mesh-element_108-itu_glass">
+		<string name="filename" value="meshes/element_108-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_108-itu_ceiling_board" name="mesh-element_108-itu_ceiling_board">
+		<string name="filename" value="meshes/element_108-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-La_Cocina_Municipal_Marketplace-itu_glass" name="mesh-La_Cocina_Municipal_Marketplace-itu_glass">
+		<string name="filename" value="meshes/La_Cocina_Municipal_Marketplace-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-La_Cocina_Municipal_Marketplace-itu_ceiling_board" name="mesh-La_Cocina_Municipal_Marketplace-itu_ceiling_board">
+		<string name="filename" value="meshes/La_Cocina_Municipal_Marketplace-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_109-itu_glass" name="mesh-element_109-itu_glass">
+		<string name="filename" value="meshes/element_109-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_109-itu_ceiling_board" name="mesh-element_109-itu_ceiling_board">
+		<string name="filename" value="meshes/element_109-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_110-itu_glass" name="mesh-element_110-itu_glass">
+		<string name="filename" value="meshes/element_110-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_110-itu_ceiling_board" name="mesh-element_110-itu_ceiling_board">
+		<string name="filename" value="meshes/element_110-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_111-itu_glass" name="mesh-element_111-itu_glass">
+		<string name="filename" value="meshes/element_111-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_111-itu_ceiling_board" name="mesh-element_111-itu_ceiling_board">
+		<string name="filename" value="meshes/element_111-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_112-itu_glass" name="mesh-element_112-itu_glass">
+		<string name="filename" value="meshes/element_112-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_112-itu_ceiling_board" name="mesh-element_112-itu_ceiling_board">
+		<string name="filename" value="meshes/element_112-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_113-itu_glass" name="mesh-element_113-itu_glass">
+		<string name="filename" value="meshes/element_113-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_113-itu_ceiling_board" name="mesh-element_113-itu_ceiling_board">
+		<string name="filename" value="meshes/element_113-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Larkin_Street_Youth_Services-itu_glass" name="mesh-Larkin_Street_Youth_Services-itu_glass">
+		<string name="filename" value="meshes/Larkin_Street_Youth_Services-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Larkin_Street_Youth_Services-itu_ceiling_board" name="mesh-Larkin_Street_Youth_Services-itu_ceiling_board">
+		<string name="filename" value="meshes/Larkin_Street_Youth_Services-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_114-itu_glass" name="mesh-element_114-itu_glass">
+		<string name="filename" value="meshes/element_114-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_114-itu_ceiling_board" name="mesh-element_114-itu_ceiling_board">
+		<string name="filename" value="meshes/element_114-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-St__Anthonys_Foundation-itu_glass" name="mesh-St__Anthonys_Foundation-itu_glass">
+		<string name="filename" value="meshes/St__Anthonys_Foundation-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-St__Anthonys_Foundation-itu_ceiling_board" name="mesh-St__Anthonys_Foundation-itu_ceiling_board">
+		<string name="filename" value="meshes/St__Anthonys_Foundation-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_115-itu_glass" name="mesh-element_115-itu_glass">
+		<string name="filename" value="meshes/element_115-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_115-itu_ceiling_board" name="mesh-element_115-itu_ceiling_board">
+		<string name="filename" value="meshes/element_115-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_116-itu_glass" name="mesh-element_116-itu_glass">
+		<string name="filename" value="meshes/element_116-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_116-itu_ceiling_board" name="mesh-element_116-itu_ceiling_board">
+		<string name="filename" value="meshes/element_116-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_117-itu_glass" name="mesh-element_117-itu_glass">
+		<string name="filename" value="meshes/element_117-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_117-itu_ceiling_board" name="mesh-element_117-itu_ceiling_board">
+		<string name="filename" value="meshes/element_117-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-275_Turk-itu_glass" name="mesh-275_Turk-itu_glass">
+		<string name="filename" value="meshes/275_Turk-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-275_Turk-itu_ceiling_board" name="mesh-275_Turk-itu_ceiling_board">
+		<string name="filename" value="meshes/275_Turk-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_118-itu_glass" name="mesh-element_118-itu_glass">
+		<string name="filename" value="meshes/element_118-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_118-itu_ceiling_board" name="mesh-element_118-itu_ceiling_board">
+		<string name="filename" value="meshes/element_118-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_119-itu_glass" name="mesh-element_119-itu_glass">
+		<string name="filename" value="meshes/element_119-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_119-itu_ceiling_board" name="mesh-element_119-itu_ceiling_board">
+		<string name="filename" value="meshes/element_119-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_120-itu_glass" name="mesh-element_120-itu_glass">
+		<string name="filename" value="meshes/element_120-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_120-itu_ceiling_board" name="mesh-element_120-itu_ceiling_board">
+		<string name="filename" value="meshes/element_120-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_121-itu_glass" name="mesh-element_121-itu_glass">
+		<string name="filename" value="meshes/element_121-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_121-itu_ceiling_board" name="mesh-element_121-itu_ceiling_board">
+		<string name="filename" value="meshes/element_121-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Kean_Hotel-itu_glass" name="mesh-Kean_Hotel-itu_glass">
+		<string name="filename" value="meshes/Kean_Hotel-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Kean_Hotel-itu_ceiling_board" name="mesh-Kean_Hotel-itu_ceiling_board">
+		<string name="filename" value="meshes/Kean_Hotel-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_122-itu_glass" name="mesh-element_122-itu_glass">
+		<string name="filename" value="meshes/element_122-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_122-itu_ceiling_board" name="mesh-element_122-itu_ceiling_board">
+		<string name="filename" value="meshes/element_122-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_123-itu_glass" name="mesh-element_123-itu_glass">
+		<string name="filename" value="meshes/element_123-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_123-itu_ceiling_board" name="mesh-element_123-itu_ceiling_board">
+		<string name="filename" value="meshes/element_123-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_124-itu_glass" name="mesh-element_124-itu_glass">
+		<string name="filename" value="meshes/element_124-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_124-itu_ceiling_board" name="mesh-element_124-itu_ceiling_board">
+		<string name="filename" value="meshes/element_124-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_125-itu_glass" name="mesh-element_125-itu_glass">
+		<string name="filename" value="meshes/element_125-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_125-itu_ceiling_board" name="mesh-element_125-itu_ceiling_board">
+		<string name="filename" value="meshes/element_125-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Frontier_Tower-itu_glass" name="mesh-Frontier_Tower-itu_glass">
+		<string name="filename" value="meshes/Frontier_Tower-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Frontier_Tower-itu_ceiling_board" name="mesh-Frontier_Tower-itu_ceiling_board">
+		<string name="filename" value="meshes/Frontier_Tower-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_126-itu_glass" name="mesh-element_126-itu_glass">
+		<string name="filename" value="meshes/element_126-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_126-itu_ceiling_board" name="mesh-element_126-itu_ceiling_board">
+		<string name="filename" value="meshes/element_126-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-City_College_of_San_Francisco_Civic_Center-itu_glass" name="mesh-City_College_of_San_Francisco_Civic_Center-itu_glass">
+		<string name="filename" value="meshes/City_College_of_San_Francisco_Civic_Center-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-City_College_of_San_Francisco_Civic_Center-itu_ceiling_board" name="mesh-City_College_of_San_Francisco_Civic_Center-itu_ceiling_board">
+		<string name="filename" value="meshes/City_College_of_San_Francisco_Civic_Center-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_127-itu_glass" name="mesh-element_127-itu_glass">
+		<string name="filename" value="meshes/element_127-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_127-itu_ceiling_board" name="mesh-element_127-itu_ceiling_board">
+		<string name="filename" value="meshes/element_127-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Boston_Hotel-itu_glass" name="mesh-Boston_Hotel-itu_glass">
+		<string name="filename" value="meshes/Boston_Hotel-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Boston_Hotel-itu_ceiling_board" name="mesh-Boston_Hotel-itu_ceiling_board">
+		<string name="filename" value="meshes/Boston_Hotel-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Civic_Center_Station-itu_glass" name="mesh-Civic_Center_Station-itu_glass">
+		<string name="filename" value="meshes/Civic_Center_Station-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Civic_Center_Station-itu_ceiling_board" name="mesh-Civic_Center_Station-itu_ceiling_board">
+		<string name="filename" value="meshes/Civic_Center_Station-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-San_Francisco_Federal_Building_Annex-itu_glass" name="mesh-San_Francisco_Federal_Building_Annex-itu_glass">
+		<string name="filename" value="meshes/San_Francisco_Federal_Building_Annex-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-San_Francisco_Federal_Building_Annex-itu_ceiling_board" name="mesh-San_Francisco_Federal_Building_Annex-itu_ceiling_board">
+		<string name="filename" value="meshes/San_Francisco_Federal_Building_Annex-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Hotel_Boyd-itu_glass" name="mesh-Hotel_Boyd-itu_glass">
+		<string name="filename" value="meshes/Hotel_Boyd-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Hotel_Boyd-itu_ceiling_board" name="mesh-Hotel_Boyd-itu_ceiling_board">
+		<string name="filename" value="meshes/Hotel_Boyd-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_128-itu_glass" name="mesh-element_128-itu_glass">
+		<string name="filename" value="meshes/element_128-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_128-itu_ceiling_board" name="mesh-element_128-itu_ceiling_board">
+		<string name="filename" value="meshes/element_128-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_129-itu_glass" name="mesh-element_129-itu_glass">
+		<string name="filename" value="meshes/element_129-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_129-itu_ceiling_board" name="mesh-element_129-itu_ceiling_board">
+		<string name="filename" value="meshes/element_129-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_130-itu_glass" name="mesh-element_130-itu_glass">
+		<string name="filename" value="meshes/element_130-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_130-itu_ceiling_board" name="mesh-element_130-itu_ceiling_board">
+		<string name="filename" value="meshes/element_130-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_131-itu_glass" name="mesh-element_131-itu_glass">
+		<string name="filename" value="meshes/element_131-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_131-itu_ceiling_board" name="mesh-element_131-itu_ceiling_board">
+		<string name="filename" value="meshes/element_131-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_132-itu_glass" name="mesh-element_132-itu_glass">
+		<string name="filename" value="meshes/element_132-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_132-itu_ceiling_board" name="mesh-element_132-itu_ceiling_board">
+		<string name="filename" value="meshes/element_132-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_133-itu_glass" name="mesh-element_133-itu_glass">
+		<string name="filename" value="meshes/element_133-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_133-itu_ceiling_board" name="mesh-element_133-itu_ceiling_board">
+		<string name="filename" value="meshes/element_133-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_134-itu_glass" name="mesh-element_134-itu_glass">
+		<string name="filename" value="meshes/element_134-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_134-itu_ceiling_board" name="mesh-element_134-itu_ceiling_board">
+		<string name="filename" value="meshes/element_134-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_135-itu_glass" name="mesh-element_135-itu_glass">
+		<string name="filename" value="meshes/element_135-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_135-itu_ceiling_board" name="mesh-element_135-itu_ceiling_board">
+		<string name="filename" value="meshes/element_135-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-OneEleven-itu_glass" name="mesh-OneEleven-itu_glass">
+		<string name="filename" value="meshes/OneEleven-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-OneEleven-itu_ceiling_board" name="mesh-OneEleven-itu_ceiling_board">
+		<string name="filename" value="meshes/OneEleven-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Alsabeel_Masjid_Noor_Al_Islam-itu_glass" name="mesh-Alsabeel_Masjid_Noor_Al_Islam-itu_glass">
+		<string name="filename" value="meshes/Alsabeel_Masjid_Noor_Al_Islam-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Alsabeel_Masjid_Noor_Al_Islam-itu_ceiling_board" name="mesh-Alsabeel_Masjid_Noor_Al_Islam-itu_ceiling_board">
+		<string name="filename" value="meshes/Alsabeel_Masjid_Noor_Al_Islam-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Bay_Hotel-itu_glass" name="mesh-Bay_Hotel-itu_glass">
+		<string name="filename" value="meshes/Bay_Hotel-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Bay_Hotel-itu_ceiling_board" name="mesh-Bay_Hotel-itu_ceiling_board">
+		<string name="filename" value="meshes/Bay_Hotel-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_136-itu_glass" name="mesh-element_136-itu_glass">
+		<string name="filename" value="meshes/element_136-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_136-itu_ceiling_board" name="mesh-element_136-itu_ceiling_board">
+		<string name="filename" value="meshes/element_136-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_137-itu_glass" name="mesh-element_137-itu_glass">
+		<string name="filename" value="meshes/element_137-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_137-itu_ceiling_board" name="mesh-element_137-itu_ceiling_board">
+		<string name="filename" value="meshes/element_137-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_138-itu_glass" name="mesh-element_138-itu_glass">
+		<string name="filename" value="meshes/element_138-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_138-itu_ceiling_board" name="mesh-element_138-itu_ceiling_board">
+		<string name="filename" value="meshes/element_138-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-361_TL_Residences-itu_glass" name="mesh-361_TL_Residences-itu_glass">
+		<string name="filename" value="meshes/361_TL_Residences-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-361_TL_Residences-itu_ceiling_board" name="mesh-361_TL_Residences-itu_ceiling_board">
+		<string name="filename" value="meshes/361_TL_Residences-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Serif-itu_glass" name="mesh-Serif-itu_glass">
+		<string name="filename" value="meshes/Serif-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Serif-itu_ceiling_board" name="mesh-Serif-itu_ceiling_board">
+		<string name="filename" value="meshes/Serif-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_139-itu_glass" name="mesh-element_139-itu_glass">
+		<string name="filename" value="meshes/element_139-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_139-itu_ceiling_board" name="mesh-element_139-itu_ceiling_board">
+		<string name="filename" value="meshes/element_139-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_140-itu_glass" name="mesh-element_140-itu_glass">
+		<string name="filename" value="meshes/element_140-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_140-itu_ceiling_board" name="mesh-element_140-itu_ceiling_board">
+		<string name="filename" value="meshes/element_140-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-SOMA_Residences-itu_glass" name="mesh-SOMA_Residences-itu_glass">
+		<string name="filename" value="meshes/SOMA_Residences-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-SOMA_Residences-itu_ceiling_board" name="mesh-SOMA_Residences-itu_ceiling_board">
+		<string name="filename" value="meshes/SOMA_Residences-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_141-itu_glass" name="mesh-element_141-itu_glass">
+		<string name="filename" value="meshes/element_141-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_141-itu_ceiling_board" name="mesh-element_141-itu_ceiling_board">
+		<string name="filename" value="meshes/element_141-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_142-itu_glass" name="mesh-element_142-itu_glass">
+		<string name="filename" value="meshes/element_142-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_142-itu_ceiling_board" name="mesh-element_142-itu_ceiling_board">
+		<string name="filename" value="meshes/element_142-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_143-itu_glass" name="mesh-element_143-itu_glass">
+		<string name="filename" value="meshes/element_143-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_143-itu_ceiling_board" name="mesh-element_143-itu_ceiling_board">
+		<string name="filename" value="meshes/element_143-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-145_TL_Residences-itu_glass" name="mesh-145_TL_Residences-itu_glass">
+		<string name="filename" value="meshes/145_TL_Residences-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-145_TL_Residences-itu_ceiling_board" name="mesh-145_TL_Residences-itu_ceiling_board">
+		<string name="filename" value="meshes/145_TL_Residences-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_144-itu_glass" name="mesh-element_144-itu_glass">
+		<string name="filename" value="meshes/element_144-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_144-itu_ceiling_board" name="mesh-element_144-itu_ceiling_board">
+		<string name="filename" value="meshes/element_144-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_145-itu_glass" name="mesh-element_145-itu_glass">
+		<string name="filename" value="meshes/element_145-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_145-itu_ceiling_board" name="mesh-element_145-itu_ceiling_board">
+		<string name="filename" value="meshes/element_145-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_146-itu_glass" name="mesh-element_146-itu_glass">
+		<string name="filename" value="meshes/element_146-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_146-itu_ceiling_board" name="mesh-element_146-itu_ceiling_board">
+		<string name="filename" value="meshes/element_146-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_147-itu_glass" name="mesh-element_147-itu_glass">
+		<string name="filename" value="meshes/element_147-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_147-itu_ceiling_board" name="mesh-element_147-itu_ceiling_board">
+		<string name="filename" value="meshes/element_147-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_148-itu_glass" name="mesh-element_148-itu_glass">
+		<string name="filename" value="meshes/element_148-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_148-itu_ceiling_board" name="mesh-element_148-itu_ceiling_board">
+		<string name="filename" value="meshes/element_148-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_149-itu_glass" name="mesh-element_149-itu_glass">
+		<string name="filename" value="meshes/element_149-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_149-itu_ceiling_board" name="mesh-element_149-itu_ceiling_board">
+		<string name="filename" value="meshes/element_149-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_150-itu_glass" name="mesh-element_150-itu_glass">
+		<string name="filename" value="meshes/element_150-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_150-itu_ceiling_board" name="mesh-element_150-itu_ceiling_board">
+		<string name="filename" value="meshes/element_150-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Hotel_Warfield-itu_ceiling_board" name="mesh-Hotel_Warfield-itu_ceiling_board">
+		<string name="filename" value="meshes/Hotel_Warfield-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Hotel_Warfield-itu_glass" name="mesh-Hotel_Warfield-itu_glass">
+		<string name="filename" value="meshes/Hotel_Warfield-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Hotel_Isabel-itu_ceiling_board" name="mesh-Hotel_Isabel-itu_ceiling_board">
+		<string name="filename" value="meshes/Hotel_Isabel-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Hotel_Isabel-itu_glass" name="mesh-Hotel_Isabel-itu_glass">
+		<string name="filename" value="meshes/Hotel_Isabel-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-US_Court_of_Appeals_9_Circuit-itu_ceiling_board" name="mesh-US_Court_of_Appeals_9_Circuit-itu_ceiling_board">
+		<string name="filename" value="meshes/US_Court_of_Appeals_9_Circuit-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-US_Court_of_Appeals_9_Circuit-itu_glass" name="mesh-US_Court_of_Appeals_9_Circuit-itu_glass">
+		<string name="filename" value="meshes/US_Court_of_Appeals_9_Circuit-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-United_Nations_Building-itu_ceiling_board" name="mesh-United_Nations_Building-itu_ceiling_board">
+		<string name="filename" value="meshes/United_Nations_Building-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-United_Nations_Building-itu_glass" name="mesh-United_Nations_Building-itu_glass">
+		<string name="filename" value="meshes/United_Nations_Building-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Windsor_Hotel-itu_ceiling_board" name="mesh-Windsor_Hotel-itu_ceiling_board">
+		<string name="filename" value="meshes/Windsor_Hotel-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Windsor_Hotel-itu_glass" name="mesh-Windsor_Hotel-itu_glass">
+		<string name="filename" value="meshes/Windsor_Hotel-itu_glass.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_glass" name="bsdf"/>
+	</shape>
+
+<!-- Volumes -->
+
+</scene>
